@@ -2,6 +2,7 @@
  * Teal & Gold theme override
  * Load AFTER your existing Bootstrap/theme stylesheet:
  *   <link rel="stylesheet" href="css/style.css">
+	<link rel="stylesheet" href="css/theme-teal-gold.css">
  *   <link rel="stylesheet" href="css/theme-teal-gold.css">
  *
  * Change the variables below to re-tune the whole palette.
